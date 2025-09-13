@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Earth 2</title>
+    <!-- font awsome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+     <!--Link Faivicon-->
+     <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon">
+
+    <!-- Vanilia Css LInk  -->
+     <link rel="stylesheet" href="style.css">
+
+    <!-- DaisyUi Link -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+
+    <!-- Tailwind Css Link -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-[#f0fdf4]">
+
+<!-- Header -->
+<header class="overflow-x-hidden w-full">
+<div class="navbar bg-base-100 shadow-sm bg-[#15803d] md:text-[#ffffff] px-[7%]">
+  <div class="navbar-start">
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="0"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        <li><a>Home</a></li>
+        <li><a>About</a></li>
+        <li><a>Contact Us</a></li>
+      </ul>
+    </div>
+    <a class="btn btn-ghost text-xl">Green Earth</a>
+  </div>
+  <div class="navbar-center hidden lg:flex">
+    <ul class="menu menu-horizontal px-1">
+      <li><a>Home</a></li>
+      <li><a>About</a></li>
+      <li><a>Contact Us</a></li>
+    </ul>
+  </div>
+  <div class="navbar-end">
+    <a class="btn rounded-3xl bg-[#facc15]">Button</a>
+  </div>
+</div>
+</header>
+
+
+<!-- Main  -->
+ <main>
+
+<!-- Hero Section  -->
+<section class="hero-section py-10 md:px-[7%] px-[5%] bg-[#c2ecd1] md:h-[300px] h-[93vh] flex items-center justify-center">
+  <div class="hero-containar text-center ">
+    <h1 class="text-2xl mb-4 font-bold">Plant a Tree, Grow a Future</h1>
+    <p class="mb-4 md:px-[550px]">Join our mission to plant 1 million trees and make the Earth greener for future
+        generations.</p>
+      <button class="btn rounded-3xl bg-[#facc15]">Get Involved</button>
+  </div>
+</section>
+
+
+<!-- All Plant Section  -->
+<section class="all-plants md:px-[7%] px-[5%]">
+  <div class="plants-containar md:flex">
+    <div class="category-containar md:w-[250px] p-5">
+      <p class="font-semibold mb-2">Category</p>
+
+      <div class="categories-list-containar w-full " id="categories-containar">
+        <button class=" w-full p-2 text-left cursor-pointer categories-btn active" onclick="allPlants()">All Trees</button>
+
+      </div>
+    </div>
+
+    <div class="loader-and-plants-containar w-full relative">
+      <div class="loader w-full" id="spinner">
+          <div class="spinner absolute  left-1/2 -translate-x-1/2 top-10">
+            <span class="loading loading-spinner text-accent"></span>
+          </div>
+      </div>
+
+      <div class="all-plants-containar w-full md:grid grid-cols-3 gap-5 p-5 " id="plants-containar">
+     
+       <!-- Goes to Js  -->
+
+      </div>
+
+
+    </div>
+
+    <div class="add-to-cart-containar md:w-[300px] w-full bg-[#fafafa] h-[500px] p-5">
+      <p class="font-semibold mb-4">Your Cart</p>
+      
+      <div class="cartHistory" id="cartHistoryContainar">
+
+        
+
+      </div>
+
+      <p class="mt-4 border-t-1 text-right w-full font-semibold flex items-center justify-end">Total :  
+        <span id="all-total"> 0 </span> 
+        <span class="text-[12px]"><i class="fa-solid fa-bangladeshi-taka-sign"></i></span>
+      </p>
+    </div>
+
+
+  </div>
+</section>
+
+
+
+<!-- Open the modal using ID.showModal() method -->
+<!-- <button class="btn" onclick="my_modal_1.showModal()">open modal</button> -->
+<dialog id="my_modal_1" class="modal">
+  <div class="modal-box">
+   <div class="div" id="details-modal">
+   <!-- Goses to js  -->
+   </div>
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button class="btn">Close</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+
+
+
+
+
+
+ </main>
+
+
+
+
+
+
+
+    <script src="./script.js"></script>
+</body>
+</html>
